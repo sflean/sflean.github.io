@@ -38,6 +38,8 @@ Interested in sponsoring the meetup? See [our sponsor page](sponsor).
 
 ## Past Session Conversation Topics
 
+- **23 Nov 2026:**
+  - Aditya Kumar ([VxLang][40]) presented "VxLang: A Systems Programming Language for Heterogeneous Computing" [video][39]<br><a href="https://www.youtube.com/watch?v=40TOVPFZm10"><img src="https://img.youtube.com/vi/40TOVPFZm10/mqdefault.jpg" width="240" alt="Watch on YouTube"></a>
 - **9 Nov 2026:**
   - Joel Dietz (Delphi Bio) presented "Delphi: Lean for Bio" [video][37]<br><a href="https://www.youtube.com/watch?v=aENq0zBnF_Y"><img src="https://img.youtube.com/vi/aENq0zBnF_Y/mqdefault.jpg" width="240" alt="Watch on YouTube"></a>
   - Harsh Gupta (Theoric Labs) presented "Building Virtual Hardware for Real Performance" [video][38]<br><a href="https://www.youtube.com/watch?v=NshoJJ2qvOs"><img src="https://img.youtube.com/vi/NshoJJ2qvOs/mqdefault.jpg" width="240" alt="Watch on YouTube"></a>
@@ -174,3 +176,5 @@ Good luck! You can ask for help in the Discord server.
 [36]: https://www.youtube.com/watch?v=85P6V4T6ps0
 [37]: https://www.youtube.com/watch?v=aENq0zBnF_Y
 [38]: https://www.youtube.com/watch?v=NshoJJ2qvOs
+[39]: https://www.youtube.com/watch?v=40TOVPFZm10
+[40]: https://vxlang.org/
