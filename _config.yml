@@ -5,7 +5,7 @@ defaults:
       path: ""
     values:
       title: "SF Lean Group @ Mox SF, 1680 Mission St (ask for door code in Discord)"
-      image: /files/photos/2026-07-06.jpg
+      image: /files/photos/2026-10-26-b.jpg
 
 plugins:
   - jekyll-redirect-from
