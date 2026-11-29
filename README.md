@@ -1,5 +1,7 @@
 # sflean.group @ Mox SF, 1680 Mission St (ask for the door code in Discord)
 
+## Every Monday, 7pm
+
 Hello! We're a friendly group of Lean enthusiasts who meet weekly for a talk or presentation, followed by discussion, hands-on learning, and group projects.
 
 Our members include researchers, industry professionals, students, startup founders, consultants, curious community members — and hopefully YOU!
