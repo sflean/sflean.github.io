@@ -40,6 +40,10 @@ Interested in sponsoring the meetup? See [our sponsor page](sponsor).
 
 ## Past Session Conversation Topics
 
+- **8 Dec 2026:**
+  - Kim Morrison (Lean FRO) presented "Tau Ceti and Formal Commons" [video][41]<br><a href="https://www.youtube.com/watch?v=g9rImJ9IvSo"><img src="https://img.youtube.com/vi/g9rImJ9IvSo/mqdefault.jpg" width="240" alt="Watch on YouTube"></a>
+- **30 Nov 2026:**
+  - Hanah Rahman (Quantum LEAN) presented "Quantum Ternary Computing for Lean" [video][42]<br><a href="https://www.youtube.com/watch?v=LhCT4qpi3cc"><img src="https://img.youtube.com/vi/LhCT4qpi3cc/mqdefault.jpg" width="240" alt="Watch on YouTube"></a>
 - **23 Nov 2026:**
   - Aditya Kumar ([VxLang][40]) presented "VxLang: A Systems Programming Language for Heterogeneous Computing" [video][39]<br><a href="https://www.youtube.com/watch?v=40TOVPFZm10"><img src="https://img.youtube.com/vi/40TOVPFZm10/mqdefault.jpg" width="240" alt="Watch on YouTube"></a>
 - **9 Nov 2026:**
@@ -180,3 +184,5 @@ Good luck! You can ask for help in the Discord server.
 [38]: https://www.youtube.com/watch?v=NshoJJ2qvOs
 [39]: https://www.youtube.com/watch?v=40TOVPFZm10
 [40]: https://vxlang.org/
+[41]: https://www.youtube.com/watch?v=g9rImJ9IvSo
+[42]: https://www.youtube.com/watch?v=LhCT4qpi3cc
